@@ -1,5 +1,45 @@
 [
 	{
+		"id": "time-lapse-499",
+		"title": "The Day of New Wishes 🌅⛅",
+		"date": "2026-01-14",
+		"category": "Spirit",
+		"tags": ["spirit", "trip", "beach", "sunrise"],
+		"description": "Fioran Amethia Sekayl (IPA : [fi.oran ameθi.a sekajl])",
+		"poster": "https://archive.org/download/time-lapse-499/Screenshot_20260114_082742_Gallery.png",
+		"videoUrl": "https://archive.org/download/time-lapse-499/time-lapse-499.mp4"
+	},
+	{
+		"id": "time-lapse-498",
+		"title": "Horizon of Hopes 🌊🌅",
+		"date": "2026-01-07",
+		"category": "Angel",
+		"tags": ["angel", "trip", "beach", "sunrise"],
+		"description": "Erifia(L), Aramia(R) (IPA : [erifi'a, arami'a])",
+		"poster": "https://archive.org/download/time-lapse-498/Screenshot_20260107_211503_Gallery.png",
+		"videoUrl": "https://archive.org/download/time-lapse-498/time-lapse-498.mp4"
+	},
+	{
+		"id": "time-lapse-497",
+		"title": "Time for White Snow ❄️⛄",
+		"date": "2025-12-22",
+		"category": "Angel",
+		"tags": ["angel", "snowy", "snowflakes", "snowman"],
+		"description": "Ysael (IPA : [ɪsa'ɛl])",
+		"poster": "https://archive.org/download/time-lapse-497/Screenshot_20251222_082951_Gallery.png",
+		"videoUrl": "https://archive.org/download/time-lapse-497/time-lapse-497.mp4"
+	},
+	{
+		"id": "time-lapse-496",
+		"title": "The Road of Starlights 🌲✨",
+		"date": "2025-12-16",
+		"category": "Spirit",
+		"tags": ["fairy", "garden", "ruins", "starrysky"],
+		"description": "Lyirea Sadiem (IPA : [lʲirɛ.a sadi'em])",
+		"poster": "https://archive.org/download/time-lapse-496/Screenshot_20251215_165943_Gallery.png",
+		"videoUrl": "https://archive.org/download/time-lapse-496/time-lapse-496.mp4"
+	},
+	{
 		"id": "time-lapse-495",
 		"title": "Deep Blue Sky 🍁🌞",
 		"date": "2025-12-10",
